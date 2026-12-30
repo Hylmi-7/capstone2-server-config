@@ -1,0 +1,10 @@
+$TTL	604800
+@	IN	SOA	16606.local. root.16606.local. (
+				1	; Serial
+			   604800	; Refresh
+			    86400	; Retry
+			  2419200	; Expire
+			   604800 )	; Negative Cache TTL
+;
+@	IN	NS	16606.local.
+66	IN	PTR	16606.local.

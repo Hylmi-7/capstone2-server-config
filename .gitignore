@@ -1,0 +1,9 @@
+.my.cnf
+rndc.key
+.env
+*.key
+*.pem
+id_rsa
+id_ed25519
+*.sql
+*.sql.gz

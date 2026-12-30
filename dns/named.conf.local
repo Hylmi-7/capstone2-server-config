@@ -1,0 +1,14 @@
+//
+// Do any local configuration here
+zone  "16606.local" {
+	type master;
+	file "/etc/bind/db.16606";
+};
+
+zone  "16.168.192.in-addr.arpa" {
+	 type master;
+	 file "/etc/bind/db.192";
+};
+
+//
+
